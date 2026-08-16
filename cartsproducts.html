@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/Style.css">
+    <link rel="stylesheet" href="Css/all.css">
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <link rel="stylesheet" href="./src/output.css">
+    
+    <title>Shopping Cart || Cartsproducts </title>
+</head>
+<body  class="bg-gray-100">
+ <!-- --------------------Start Section-one ----------------------- -->
+    <main>
+        <section-one>
+
+            <div class="w-full h-screen relative  ">
+                <!-- <img src="Images/47.jpg" alt="" class="w-full bg-center bg-cover   absolute"> -->
+
+                    <header class=" w-full top-0 fixed  z-40">
+                        <div class="w-full h-fit p-4 px-40 bg-gray-400 flex lg:flex-row justify-between items-center   z-40 ">
+                        
+                            <a href="index.html" class="text-2xl tracking-tight  ">Shopping Cart</a>
+
+                            <nav>
+                                <ul id="links" class=" flex lg:flex-row gap-4 flex-col  " >
+                                    <Li class="bg-slate-50 rounded-lg px-4 p-2"><a href="Log In.html">  Sign In &nbsp;</a></Li>
+                                    <Li class="bg-slate-50 rounded-lg px-4 p-2"><a href="Register.html">Sign Out</a></Li>
+                                </ul>
+
+                                <ul id="userinfo" class=" flex   ayahamdy  " style="display: none;" >
+                                    <li class="inline-block bg-slate-50 rounded-lg px-4 p-2 "><a href="" id="name"  ></a></li>
+                                    <li class="group inline-block relative  " id="listbtn">
+                                        <i class="fa-solid fa-cart-shopping text-2xl px-4 p-2 text-white hover:cursor-pointer"></i>
+                                        <div class="absolute right-2 top-0.5 rounded-full  bg-red-500 size-4 text-center flex justify-center items-center">
+                                            <span class="text-[10px] text-white  "><i class="fa-solid fa-1"></i></span>
+                                        </div>
+                                            <div class="w-52  h-fit p-3  border-[1px] -translate-y-[48px] opacity-0 group-hover:translate-y-0.5 group-hover:opacity-100 
+                                            -mt-0.5 transition-all duration-500 bg-amber-400  top-14.5 -left-16 absolute -z-10 " id="dropdown"  style="display: none;">
+                                                <p class="w-full text-center bg-green-400"><a href="ViewProduct.html" class="w-full inline-block ">View All Products</a></p>
+                                            </div>
+                                    
+                                    </li>
+                                    <Li class="inline-block bg-slate-50 rounded-lg px-4 p-2 "><a href="Register.html">Sign Out</a></Li>
+
+                                </ul>
+                            </nav>
+                        
+                        </div>
+                     </header>
+
+
+
+                     <!-- <div class=" w-[700px] h-fit bg-gray-400 p-5 px-8 grid grid-cols-1 gap-3 rounded-lg
+                            top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 absolute ">
+                         <h1 class="text-center ">Cartsproducts &hearts;</h1>        
+
+                     </div> -->
+
+                <div class=" w-full h-fit  p-10 px-14 mt-20 flex flex-col gap-4 " id="products">
+                    
+                </div>
+
+                
+
+        </section-one>
+    </main>
+ <!-- --------------------End Section-one ----------------------- -->
+
+ <!-- --------------------Start Section-Two ----------------------- -->
+ <!-- --------------------End Section-Two ----------------------- -->
+ <!-- --------------------Start Section-Three ----------------------- -->
+ <!-- --------------------End Section-Three ----------------------- -->
+ <!-- --------------------Start Section-Four ----------------------- -->
+ <!-- --------------------End Section-Four ----------------------- -->
+
+
+
+    <script src="js/carts.js"></script>
+    <script src="js/user.js"></script>
+
+    
+</body>
+</html>
